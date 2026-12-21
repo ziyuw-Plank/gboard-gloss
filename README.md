@@ -111,7 +111,7 @@ python3 tools/build_dicts.py   # 可选：重新生成词典
 - 灵感：[青简 Qingjian](https://github.com/qingjian-team/qingjian)
 - 词典：CC-CEDICT、JMdict/EDRDG、FreeDict，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
 - 在线补全（可选）：MyMemory Translation API
-- 许可：[GPL-3.0-or-later](LICENSE)。本项目与 Google 无关。
+- 原创代码许可：[MITNC-1.0（MIT + NO CLAUDE）](LICENSE)；第三方组件和词典数据仍遵循各自的原许可证，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。本项目与 Google 无关。
 
 ---
 
@@ -204,7 +204,7 @@ JDK 17 + Android SDK, then `./gradlew assembleRelease`.
 **Which languages?** Chinese, English, Japanese, German, French, Spanish, Russian (some pairs via English).
 
 ### Credits & license
-Dictionaries: CC-CEDICT, JMdict/EDRDG, FreeDict — see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). On-device NMT: Google ML Kit Translation (subject to the ML Kit terms). Optional online: MyMemory. Code licensed [GPL-3.0-or-later](LICENSE). Not affiliated with Google; Gboard is a trademark of Google LLC.
+Dictionaries: CC-CEDICT, JMdict/EDRDG, FreeDict — see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). On-device NMT: Google ML Kit Translation (subject to the ML Kit terms). Optional online: MyMemory. Original project code licensed under [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE); third-party components and dictionary data retain their respective licenses (see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)). Not affiliated with Google; Gboard is a trademark of Google LLC.
 
 ## Keywords
 Gboard, Gboard translation, Gboard 翻译, 谷歌输入法, 谷歌输入法翻译, LSPosed, LSPosed module, Xposed module, Xposed 模块, 输入法翻译, 候选词翻译, bilingual candidates, 双语候选词, 外语学习, language learning keyboard, vocabulary learning, domain glossary, 领域词表, Android, root, Magisk, Zygisk, offline dictionary, 离线词典, CC-CEDICT, JMdict, FreeDict, jieba, Chinese word segmentation, 中文分词, phrase translation, 短语翻译, Qingjian, 青简, Material You, online translation, 在线翻译, Vector, modules.lsposed.org, io.github.ziyuw_plank.gboardgloss, SoftKeyView, concept diagram, neural machine translation, NMT, on-device translation, offline translation, ML Kit, ML Kit Translation, Google ML Kit, hybrid translation, grammar-aware translation, sentence translation, 神经网络翻译, 神经机器翻译, 端侧翻译, 离线翻译, 本地翻译, 混合翻译, 整句翻译, 隐私翻译
